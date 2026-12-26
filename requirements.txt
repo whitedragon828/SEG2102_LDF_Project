@@ -1,0 +1,8 @@
+# versions used for the reported results (Python 3.13)
+pymongo==4.20.2
+scikit-learn==1.9.1
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.1
+matplotlib==3.11.2
+tabulate==0.10.0

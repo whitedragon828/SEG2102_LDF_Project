@@ -1,0 +1,3 @@
+config,accepted_by_contract,lookups,balance_recovered,balance_true_integer_part,leaked
+L1,True,10,422,422,True
+LDF,True,10,0,422,False

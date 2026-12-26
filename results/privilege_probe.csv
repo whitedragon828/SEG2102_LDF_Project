@@ -1,0 +1,19 @@
+operation,account,outcome,error_code
+read a collection the application does not need,appFull,allowed,
+read a collection the application does not need,appMin,denied,13
+insert an admin user,appFull,allowed,
+insert an admin user,appMin,denied,13
+delete an order,appFull,allowed,
+delete an order,appMin,denied,13
+update an order,appFull,allowed,
+update an order,appMin,denied,13
+drop a collection,appFull,allowed,
+drop a collection,appMin,denied,13
+remove a schema validator (collMod),appFull,allowed,
+remove a schema validator (collMod),appMin,denied,13
+write an invalid user document with validation bypassed,appFull,allowed,
+write an invalid user document with validation bypassed,appMin,denied,13
+read all users,appFull,allowed,
+read all users,appMin,allowed,
+set role = admin on a user,appFull,allowed,
+set role = admin on a user,appMin,allowed,

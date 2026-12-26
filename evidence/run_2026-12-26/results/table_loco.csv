@@ -1,0 +1,7 @@
+held_out,attacks,D1,D2,D2_no_endpoint,L1
+auth_bypass,200,5,50,33,0
+dos,10,0,0,0,0
+exfiltration,70,10,43,11,0
+js_injection,40,0,40,40,0
+mass_assignment,50,35,50,39,0
+all,370,50,183,123,0
