@@ -2,6 +2,37 @@
 
 Reproducibility package for the SEG2102 final assessment report.
 
+## Jupyter Notebook
+
+[Open the Group 81 analysis notebook](Group81_Analysis.ipynb) to view the saved tables and charts.
+
+The notebook compares 44,202 records from the [original results](results/) and the
+[26 December repeat run](evidence/run_2026-12-26/results/), excluding request timings
+from the equality check. It recalculates attack success and false-positive rates,
+examines missed attacks in categories withheld from training, and compares latency
+and throughput across the two runs.
+
+### Run the analysis locally
+
+Clone or download and extract the **whole repository** so both results folders
+are available. Open PowerShell in the folder containing this README. With
+Python 3.13 installed, run the following commands. Skip the first command if
+you already have a `.venv` environment for this project.
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install pandas numpy matplotlib jupyterlab ipykernel
+.\.venv\Scripts\python.exe -m jupyterlab Group81_Analysis.ipynb
+```
+
+In JupyterLab, select **Kernel → Restart Kernel and Run All Cells**.
+The first check should print `44,202 matching records across the four files.`
+The remaining cells display the metric tables and two figures.
+
+The notebook reads the saved CSV files without starting MongoDB. To collect
+fresh measurements, follow [Run it](#run-it) below. Run the notebook first
+to check the original results before regenerating any CSV files.
+
 ## What is evaluated
 Seven configurations of the same deliberately vulnerable data-access layer (`src/app.py`, 5 endpoints):
 
